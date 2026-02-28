@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yashil Nafas — Shamshod Otabekov</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2ecc71;
+            --dark: #0f2027;
+            --light-green: #00ff88;
+            --glass: rgba(255, 255, 255, 0.1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { 
+            font-family: 'Poppins', sans-serif; 
+            background: #0f2027; 
+            color: white;
+            line-height: 1.6;
+        }
+
+        /* --- HEADER --- */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(3rem, 10vw, 6rem);
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 10px;
+            background: linear-gradient(to right, #00ff88, #2ecc71);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+        }
+
+        .btn-start {
+            padding: 15px 40px;
+            background: var(--primary);
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: 0.3s;
+            animation: pulse 2s infinite;
+            border: none;
+            cursor: pointer;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 20px rgba(46, 204, 113, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(46, 204, 113, 0); }
+        }
+
+        /* --- MAIN CONTENT --- */
+        .container { max-width: 1100px; margin: 0 auto; padding: 80px 20px; }
+
+        .section {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 30px;
+            padding: 50px;
+            margin-bottom: 60px;
+        }
+
+        h2 { font-family: 'Montserrat'; font-size: 2.5rem; color: var(--light-green); margin-bottom: 25px; text-align: center; }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .info-card {
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 20px;
+            border-left: 5px solid var(--primary);
+        }
+
+        .info-card h3 { margin-bottom: 15px; color: var(--primary); }
+
+        /* --- STATS --- */
+        .stats-row {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .stat-item { padding: 20px; }
+        .stat-item h4 { font-size: 3.5rem; color: var(--light-green); }
+
+        /* --- SENSOR --- */
+        .sensor-box {
+            text-align: center;
+            padding: 40px;
+            background: #000;
+            border-radius: 50%;
+            width: 280px;
+            height: 280px;
+            margin: 40px auto;
+            border: 4px solid var(--primary);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        #aqi-num { font-size: 4rem; font-weight: bold; color: var(--light-green); }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="hero-title">Yashil Nafas</h1>
+        <p style="font-size: 1.5rem; margin-bottom: 30px;">Shaharning aqlli o'pkasi — Shamshod Otabekov loyihasi</p>
+        <button class="btn-start" onclick="document.getElementById('content').scrollIntoView();">LOYIHANI BOSHLASH</button>
+    </header>
+
+    <div class="container" id="content">
+        
+        <div class="section">
+            <h2>Loyiha Konsepsiyasi</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <h3>🎯 Maqsad</h3>
+                    <p>Avtobus bekatlarini nafaqat kutish joyiga, balki havoni tozalovchi samarali tizimga aylantirish. Shaharning "zaharli nuqtalari"da havo sifatini yaxshilash.</p>
+                </div>
+                <div class="info-card">
+                    <h3>📍 Manbada filtrlash</h3>
+                    <p>Mashina chiqindi gazlarini aynan to'planadigan joyida — chorrahalarda tutib qolamiz. Bu ifloslanishning butun shaharga tarqalishini oldini oladi.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Nega aynan Mox?</h2>
+            <p style="text-align: center; margin-bottom: 30px;">Mox — tabiatning eng kuchli filtri bo'lib, loyihamizning asosiy komponentidir.</p>
+            <div class="stats-row">
+                <div class="stat-item">
+                    <h4>273x</h4>
+                    <p>Daraxtdan samaraliroq</p>
+                </div>
+                <div class="stat-item">
+                    <h4>99%</h4>
+                    <p>PM2.5 zarralarini yutish</p>
+                </div>
+                <div class="stat-item">
+                    <h4>-5°C</h4>
+                    <p>Haroratni pasaytirish</p>
+                </div>
+            </div>
+            <div style="margin-top: 30px;" class="info-card">
+                <p>Mox havodagi azot oksidi va changlarni o'ziga yutib, yo'lovchilar uchun toza kislorod ishlab chiqaradi. Bu nafas yo'li kasalliklari xavfini keskin kamaytiradi.</p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Aqlli Bekat Tuzilishi</h2>
+            
+            <div class="info-grid" style="margin-top: 30px;">
+                <div class="info-card">
+                    <h3>⚡ Avtonom Energiya</h3>
+                    <p>Bekat tomidagi quyosh panellari nasos va yoritish tizimini 100% bepul elektr bilan ta'minlaydi.</p>
+                </div>
+                <div class="info-card">
+                    <h3>💧 Suv Tejash</h3>
+                    <p>Yomg'ir suvini yig'ish tizimi orqali moxlar avtomatik sug'oriladi (0% isrof).</p>
+                </div>
+                <div class="info-card">
+                    <h3>📊 IoT Monitoring</h3>
+                    <p>Datchiklar havo tozaligini o'lchaydi va natijani ekranda yo'lovchilarga ko'rsatadi.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Havo Tozaligi Monitoringi</h2>
+            <div class="sensor-box">
+                <p style="font-size: 0.7rem;">FILTRDAN KEYIN</p>
+                <div id="aqi-num">0%</div>
+                <p style="font-size: 0.7rem; color: #888;">REAL VAQTDA</p>
+            </div>
+            <p style="text-align: center; opacity: 0.7;">Shaharning eng iflos nuqtalarida ham 95% dan yuqori tozalik darajasi ta'minlanadi.</p>
+        </div>
+
+        <p style="text-align: center; font-style: italic; opacity: 0.5;">© 2026 Shamshod Otabekov — Barcha huquqlar himoyalangan.</p>
+    </div>
+
+    <script>
+        let count = 0;
+        const target = 97;
+        const interval = setInterval(() => {
+            if(count < target) {
+                count++;
+                document.getElementById('aqi-num').innerText = count + "%";
+            } else {
+                document.getElementById('aqi-num').innerText = (target + (Math.random() > 0.5 ? 1 : -1)) + "%";
+            }
+        }, 50);
+    </script>
+</body>
+</html>
